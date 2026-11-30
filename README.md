@@ -288,3 +288,13 @@ Documentazione tecnica, fonti, test e strumenti di manutenzione sono raccolti in
 
 Dalla radice del repository esegui `python _support/tools/catalog.py --check` per controllare che gli indici generati siano allineati alle fonti. Il controllo della navigazione non esegue SQL e non attesta il comportamento sul database: le prove di compatibilità e i loro limiti sono documentati in [_support/tests/](_support/tests/README.md) e nelle [evidenze](_support/docs/evidence/README.md).
 
+
+<!-- BEGIN MOHAMED-DN PROJECT CONTEXT -->
+## Project context
+
+This PostgreSQL operations library is part of my DBA foundation: practical diagnostics, explicit prerequisites and repeatable procedures. It informs my wider infrastructure work without depending on the NERO projects.
+
+Related work: [Oracle DBA Lab](https://github.com/Mohamed-DN/dba_oracle_lab) (Oracle operations and recovery) · [DB-AI](https://github.com/Mohamed-DN/DB-AI) (inventory and AI assistance under development) · [NERO vision](https://github.com/Mohamed-DN/NeroOS) (long-term vision only).
+
+[About Mohamed and the full project map](https://github.com/Mohamed-DN)
+<!-- END MOHAMED-DN PROJECT CONTEXT -->
